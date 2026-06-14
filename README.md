@@ -38,12 +38,12 @@ Animated Kivy desktop interface
 
 ## 🛠️ Built With
 
-Python
-Kivy
-Google Sheets API
-Google Drive API
-gspread
-OAuth2
+- Python
+- Kivy
+- Google Sheets API
+- Google Drive API
+- gspread
+- OAuth2
 
 ---
 
@@ -56,16 +56,16 @@ Although this version never expanded beyond its own Google Sheets backend, it su
 
 ## ⚙️ Key Features
 
-Role-based access control
-Google Sheets database integration
-Employee authentication
-Employee account creation
-Store-specific employee records
-Weekly availability management
-Dashboard interface
-Animated desktop UI
-Modular panel architecture
-Expandable framework for future systems
+- Role-based access control
+- Google Sheets database integration
+- Employee authentication
+- Employee account creation
+- Store-specific employee records
+- Weekly availability management
+- Dashboard interface
+- Animated desktop UI
+- Modular panel architecture
+- Expandable framework for future systems
 
 ---
 
@@ -73,14 +73,14 @@ Expandable framework for future systems
 The original vision consisted of multiple independent Google Sheets systems, each responsible for a different operational area while sharing information through a central application.
 Planned modules included:
 
-Employee Availability
-Scheduling
-Attendance Tracking
-Internal Messaging
-Employee Training
-Operational Reporting
-Task Management
-Performance Tracking
+- Employee Availability
+- Scheduling
+- Attendance Tracking
+- Internal Messaging
+- Employee Training
+- Operational Reporting
+- Task Management
+- Performance Tracking
 
 Although these integrations were never completed, the modular architecture directly influenced the design philosophy later used to build CrewPulse.
 
@@ -88,12 +88,12 @@ Although these integrations were never completed, the modular architecture direc
 
 ## 🚀 How It Works
 
-Employee selects their store.
-User logs in or creates a new account.
-Permissions are assigned based on employee role.
-Dashboard displays role-specific tools.
-Employee data is synchronized through Google Sheets.
-Individual management modules provide access to operational features.
+1. Employee selects their store.
+2. User logs in or creates a new account.
+3. Permissions are assigned based on employee role.
+4. Dashboard displays role-specific tools.
+5. Employee data is synchronized through Google Sheets.
+6. Individual management modules provide access to operational features.
 
 ---
 ## 📸 Screenshots
